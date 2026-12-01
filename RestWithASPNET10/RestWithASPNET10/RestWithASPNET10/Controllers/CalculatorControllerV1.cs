@@ -22,6 +22,8 @@ namespace RestWithASPNET10.Controllers
             return BadRequest("Invalid");
         }
 
+        // -----------------------------------------------------------
+
         [HttpGet("subtract/{firstNumber}/{secondNumber}")]
 
         // Com IActionResult, tens mais flexibilidade para devolver diferentes respostas HTTP como decimal, BadRequest("Invalid")
@@ -36,6 +38,7 @@ namespace RestWithASPNET10.Controllers
             return BadRequest("Invalid");
         }
 
+        // -----------------------------------------------------------
 
         [HttpGet("multiply/{firstNumber}/{secondNumber}")]
 
@@ -51,6 +54,7 @@ namespace RestWithASPNET10.Controllers
             return BadRequest("Invalid");
         }
 
+        // -----------------------------------------------------------
 
         [HttpGet("divide/{firstNumber}/{secondNumber}")]
 
@@ -66,7 +70,7 @@ namespace RestWithASPNET10.Controllers
             return BadRequest("Invalid");
         }
 
-
+        // -----------------------------------------------------------
 
         [HttpGet("average/{firstNumber}/{secondNumber}")]
         public IActionResult Average(string firstNumber, string secondNumber)
@@ -80,6 +84,7 @@ namespace RestWithASPNET10.Controllers
             return BadRequest("Invalid");
         }
 
+        // -----------------------------------------------------------
 
         [HttpGet("squareRoot/{number}")]
         public IActionResult SquareRoot(string number)
@@ -101,6 +106,7 @@ namespace RestWithASPNET10.Controllers
             return BadRequest("Invalid");
         }
 
+        // -----------------------------------------------------------
 
         private decimal ConvertToDecimal(string strNumber)
         {
