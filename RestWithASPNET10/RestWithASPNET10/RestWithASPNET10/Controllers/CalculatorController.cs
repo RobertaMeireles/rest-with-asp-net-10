@@ -1,9 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using MyCalculator.Services;
 using RestWithASPNET10.Helpers;
 using RestWithASPNET10.Services.Interfaces;
-using System.Runtime.Intrinsics.X86;
-
 
 namespace RestWithASPNET10.Controllers
 {
@@ -21,9 +18,9 @@ namespace RestWithASPNET10.Controllers
             // Fica fortemente dependente de uma implementação específica.
             // Se quiseres trocar o Service, tens de alterar o Controller.
             // Torna os testes mais difíceis.
-        private readonly ICalculatorService _calculatorService;
+        private readonly ICalculatorServices _calculatorService;
 
-        public CalculatorController(ICalculatorService calculatorService)
+        public CalculatorController(ICalculatorServices calculatorService)
         {
             _calculatorService = calculatorService;
         }

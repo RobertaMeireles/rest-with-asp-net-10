@@ -2,7 +2,7 @@
 
 namespace RestWithASPNET10.Services.Interfaces
 {
-    public interface ICalculatorService
+    public interface ICalculatorServices
     {
         decimal Sum(decimal firstNumber, decimal secondNumber);
 

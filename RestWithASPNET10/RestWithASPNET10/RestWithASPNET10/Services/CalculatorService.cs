@@ -4,9 +4,9 @@ using RestWithASPNET10.Services.Interfaces;
 using System.Numerics;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
-namespace MyCalculator.Services
+namespace RestWithASPNET10.Services
 {
-    public class CalculatorService : ICalculatorService
+    public class CalculatorService : ICalculatorServices
     {
         public decimal Sum(decimal firstNumber, decimal secondNumber)
         {

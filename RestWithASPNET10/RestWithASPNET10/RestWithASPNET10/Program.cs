@@ -1,4 +1,4 @@
-using MyCalculator.Services;
+using RestWithASPNET10.Services;
 using RestWithASPNET10.Services.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -7,7 +7,8 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 
-builder.Services.AddScoped<ICalculatorService, CalculatorService>();
+builder.Services.AddScoped<ICalculatorServices, CalculatorService>();
+builder.Services.AddScoped<IPersonServices, PersonServices>();
 
 var app = builder.Build();
 
